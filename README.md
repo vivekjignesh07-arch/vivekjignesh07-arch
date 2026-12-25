@@ -1,67 +1,131 @@
 <div align="center">
-  <h1>Hi there, I'm Vivek J. Jaglaganeshwala 👋</h1>
-  <h3>B.C.A. (AI & Data Analytics - Honours) Student | AI/ML, Data Analytics & Python</h3>
-  <p>Surat, Gujarat, India 🇮🇳</p>
+
+Hi, I'm Vivek J. Jaglaganeshwala 👋
+
+AI & Machine Learning | Data Analytics | Python Development
+
+Final-year B.C.A. (Honours) student · Surat, Gujarat, India
+
+
+
+
+Open to internships and entry-level opportunities in AI/ML, Data Analytics and Python Development.
+
 </div>
 
----
+About Me
 
-### 👋 Introduction
-Final-year **B.C.A. student specializing in Artificial Intelligence and Data Analytics (Honours)** at Vivekanand College for Advance Computer & Information Science (Affiliated to VNSGU), currently in Semester 6[cite: 1]. I have hands-on experience in Python development, machine learning, deep learning, and LLM-based applications, and I am looking for entry-level roles or internships as an **AI/ML Associate, Data Analyst, or Python Developer**[cite: 1].
+I'm a final-year B.C.A. (Honours) student specializing in Artificial Intelligence and Data Analytics at Vivekanand College for Advance Computer & Information Science, affiliated with Veer Narmad South Gujarat University (VNSGU).
 
----
+Through academic projects, I've gained hands-on experience building Python applications, machine learning and deep learning models, and LLM-powered solutions. I'm particularly interested in applying AI to real-world problems and turning data into useful insights.
 
-### 🛠️ Technical Skills
+Focus areas: Machine Learning, Deep Learning, Generative AI, RAG and Data Analytics
 
-- **Programming:** Python, C, SQL, R, Java, JavaScript, HTML, CSS[cite: 1]
-- **Libraries & Frameworks:** NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, Keras, PyTorch, Flask, FastAPI, Streamlit, Gradio, SQLAlchemy[cite: 1]
-- **AI / Machine Learning:** Machine Learning, Artificial Neural Networks, Deep Learning, CNN, Generative AI & LLMs, Prompt Engineering, RAG, LangChain, CrewAI, Hugging Face, Ollama[cite: 1]
-- **Data & Analytics:** Data Cleaning & Analysis, Data Visualization, Power BI, Tableau, MS Excel, MySQL, SQLite[cite: 1]
-- **Web & Tools:** JSON, Bootstrap, Linux (shell scripting), Google Colab, VS Code[cite: 1]
+Career interests: AI/ML Associate, Data Analyst and Python Developer
 
----
+Expected graduation: 2027
 
-### 🚀 Projects
+Technical Skills
 
-#### **Foster.ai – ASL Sign Language to Text and Speech Translator**
-- Built an AI system that recognizes American Sign Language (ASL) gestures and converts them into on-screen text and spoken audio to help bridge communication gaps for people with hearing or speech impairments[cite: 1].
-- Trained and evaluated a CNN model in Python for gesture classification using accuracy and confusion-matrix analysis[cite: 1].
-- **Tech Stack:** Python, TensorFlow/Keras, NumPy, Streamlit[cite: 1]
+Area
 
----
+Technologies
 
-### 💼 Work Experience
+Programming
 
-- **Ananta Company** — *Data Entry, Data Analysis & Self-Marketing*[cite: 1]
-  - Managed company records and performed accurate data entry and analysis to support daily operations and business decisions[cite: 1].
-  - Supported self-marketing and promotional activities[cite: 1].
-- **Gautam Book & Uniform** — *Sales Assistant*[cite: 1]
-  - Assisted customers in selecting and purchasing stationery products, handled sales and inquiries, and supported daily store operations[cite: 1].
+Python, C, SQL, R, Java, JavaScript, HTML, CSS
 
----
+Machine Learning & Deep Learning
 
-### 🎓 Education
-- **B.C.A. (Artificial Intelligence & Data Analytics) – Honours** *(Expected 2027, Semester 6)*[cite: 1]
-  - Vivekanand College for Advance Computer & Information Science (Affiliated to VNSGU)[cite: 1]
+Scikit-learn, TensorFlow, Keras, PyTorch, ANN, CNN
 
----
+Generative AI & LLMs
 
-### 🌱 Soft Skills
-Communication & Presentation • Teamwork & Collaboration • Problem Solving • Critical Thinking • Time Management • Technical Documentation • Adaptability & Quick Learning[cite: 1]
+Prompt Engineering, RAG, LangChain, Hugging Face, Ollama, CrewAI, AutoGen
 
----
+Data Analysis & Visualization
 
-### 📊 GitHub Stats
+NumPy, Pandas, Matplotlib, Power BI, Tableau, Microsoft Excel, Data Cleaning
+
+Application Development
+
+Flask, FastAPI, Streamlit, Gradio, SQLAlchemy, Laravel, Bootstrap
+
+Databases & Vector Search
+
+MySQL, SQLite, FAISS, Chroma
+
+Development Tools
+
+GitHub, VS Code, Google Colab, Linux Shell Scripting, JSON
+
+Featured Academic Projects
+
+Foster.ai — ASL Sign Language to Text and Speech Translator
+
+An AI-powered accessibility project designed to bridge communication gaps by converting American Sign Language gestures into on-screen text and spoken audio.
+
+Developed a CNN-based gesture classification model using Python.
+
+Evaluated model performance using accuracy and confusion-matrix analysis.
+
+Built an interactive interface for presenting the translated output.
+
+Tech stack: Python · TensorFlow · Keras · NumPy · Streamlit
+
+Mitakshara.ai — Legal Document Q&A and Statute Cross-Reference Assistant
+
+An LLM-powered assistant designed to answer questions about legal documents and cross-reference relevant statutes to support legal research.
+
+Applied Retrieval-Augmented Generation (RAG) to ground responses in source documents.
+
+Used embeddings and semantic search to retrieve relevant context and reduce unsupported responses.
+
+Combined local LLM tools and vector databases with an interactive interface.
+
+Tech stack: Python · LangChain · Hugging Face · Ollama · Chroma · FAISS · Streamlit
+
+Education
+
+Bachelor of Computer Applications (Honours) — Artificial Intelligence & Data Analytics
+Vivekanand College for Advance Computer & Information Science
+Affiliated with Veer Narmad South Gujarat University (VNSGU)
+Semester 6 · Expected graduation: 2027
+
+Work Experience
+
+Ananta Company — Data Entry, Data Analysis & Self-Marketing
+
+Maintained company records and performed data entry and analysis to support business operations.
+
+Supported self-marketing and promotional activities.
+
+Gautam Book & Uniform — Sales Assistant
+
+Assisted customers with stationery purchases, sales and product inquiries.
+
+Supported daily store operations and maintained customer service standards.
+
+Professional Skills
+
+Communication & Presentation · Teamwork & Collaboration · Problem Solving · Critical Thinking · Time Management · Technical Documentation · Adaptability
+
+GitHub Activity
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=vivekjignesh07-arch&show_icons=true&theme=transparent&hide_border=true" alt="Vivek's GitHub statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekjignesh07-arch&layout=compact&theme=transparent&hide_border=true" alt="Most used languages on GitHub" />
+
 </div>
 
----
+Let's Connect
 
-### 📫 Contact & Links
-- **Email:** [vivekjignesh07@gmail.com](mailto:vivekjignesh07@gmail.com)[cite: 1]
-- **Phone:** +91 7862956043[cite: 1]
-- **Location:** Amroli, Surat, Gujarat, India[cite: 1]
-- **GitHub:** `https://github.com/YOUR_GITHUB_USERNAME`
-- **LinkedIn:** `https://linkedin.com/in/YOUR_LINKEDIN_USERNAME`
+I'm interested in internship opportunities, entry-level roles and collaborative projects in AI, machine learning, data analytics and Python development.
+
+Email: vivekjignesh07@gmail.com
+
+GitHub: @vivekjignesh07-arch
+
+Location: Surat, Gujarat, India
